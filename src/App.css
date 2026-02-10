@@ -1,0 +1,103 @@
+/* --- LAYOUT FIXES (Add this to the very top) --- */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #e8e8e8; /* Background matches the container */
+}
+
+
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  max-width: none; /* Overrides default React limits */
+  text-align: left; /* Resets default center text alignment */
+}
+
+/* --- YOUR KEYPAD STYLES --- */
+
+/* Centers the app on the screen */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh; /* Takes up full viewport height */
+  background-color: #e8e8e8; 
+}
+
+/* The main box holding the calculator */
+.keypad {
+  background-color: #333; /* Dark casing */
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+  width: 320px;
+  /* Ensure keypad doesn't shrink on small screens */
+  flex-shrink: 0; 
+}
+
+/* The black screen at the top */
+.display-screen {
+  background-color: black;
+  height: 70px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 2px solid #555;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 15px;
+  overflow: hidden;
+}
+
+/* The text inside the screen */
+.display-text {
+  color: #ffff00;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.4rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+/* Rows to hold the buttons */
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  gap: 10px;
+}
+
+/* Button Styling */
+button {
+  flex: 1;
+  height: 55px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #f0f0f0; 
+  color: #333;
+  box-shadow: 0 4px 0 #bbb;
+  transition: all 0.1s ease;
+}
+
+button:hover {
+  background-color: #ffffff;
+}
+
+button:active {
+  transform: translateY(4px);
+  box-shadow: 0 0 0 #bbb;
+}
+
+.action-btn {
+  background-color: #dcdcdc;
+  font-size: 1rem;
+  text-transform: uppercase;
+}
